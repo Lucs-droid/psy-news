@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:07:24.485978+00:00",
+ "generated_at": "2026-12-06T19:16:12.928658+00:00",
  "categories": [
   {
    "id": "psih",
@@ -163,9 +163,9 @@
    "category": "wellbeing",
    "home": null,
    "type": "gnews",
-   "ok": true,
-   "error": null,
-   "count": 11
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22workplace+mental+health%22+OR+%22employee+mental+health%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "count": 0
   },
   {
    "id": "s14",
@@ -285,7 +285,7 @@
    "type": "gnews",
    "ok": true,
    "error": null,
-   "count": 7
+   "count": 8
   },
   {
    "id": "s26",
@@ -500,6 +500,50 @@
  ],
  "items": [
   {
+   "title": "Keeping sentimental items safely stored away might backfire in a surprising way, study suggests",
+   "link": "https://www.psypost.org/keeping-sentimental-items-safely-stored-away-might-backfire-in-a-surprising-way-study-suggests/",
+   "date": "2026-12-06T19:00:49+00:00",
+   "summary": "People often lock cherished keepsakes away to protect them, yet new research suggests that using sentimental items regularly tends to increase their emotional worth by bringing meaningful memories to mind more often.",
+   "author": "Eric W. Dolan",
+   "publisher": null,
+   "id": "b7fbd7b042f0",
+   "source": "s0",
+   "category": "psih"
+  },
+  {
+   "title": "Orders - Harvard Business Review",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCalNESUJmdk0zQTNET1hENVJqRG13MVByak1CdTV0OHJDTFNueGEtMXZIcmQ5cTZNX25lMjJ6YksxY1QzdU1CSw?oc=5",
+   "date": "2026-12-06T17:40:07+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Harvard Business Review",
+   "id": "eea33695f681",
+   "source": "s26",
+   "category": "leadership"
+  },
+  {
+   "title": "5 Ways to Work With Emotions in Psychotherapy",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzd21hV2dFcDJwZEdNY0xaM3dLbDF2VzdqZFlHczN5VVVQS2ptWHdDeDY2UHFmMzJtN1pFMWJ6eV9COEc4c3NvOHQ1cGVYRlc0UHF0ZWJPU2cwN1IwSVp1Y1pxWi1BZGFqbXNjWUJGQQ?oc=5",
+   "date": "2026-12-06T17:17:21+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "American Psychological Association (APA)",
+   "id": "44b3c71120dc",
+   "source": "s6",
+   "category": "psih"
+  },
+  {
+   "title": "- British Psychological Society",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVEg3clN5Vm5rcEd3ZlB3MzhkMFZvZE13WDNTQ1hsUldSRTZPb1ZnZmdYcVNMZzE2Z2dONW1xdjhZenVMNHhIQ040S0xHNUY5ZExxQjR0T2t6VFJ4QWt6TTh5eTB0TWZ6Z0V1VE1adDZMM3hfemw0RERET1RKTlZNWG45S1JRaW44MGlKeTlBVzRiNmpUd3JhMXpSQzFEQk8wTlVpV0ljUUxRTFpvczJ1VHpBbjhiWDk1N1NQbTY0ZHdpYlBnTDlXT1dzYw?oc=5",
+   "date": "2026-12-06T17:07:01+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "British Psychological Society",
+   "id": "ccc1810310e4",
+   "source": "s7",
+   "category": "psih"
+  },
+  {
    "title": "New study links the appeal of Donald Trump and Elon Musk to an old New York political style",
    "link": "https://www.psypost.org/new-study-links-the-appeal-of-donald-trump-and-elon-musk-to-an-old-new-york-political-style/",
    "date": "2026-12-06T17:00:44+00:00",
@@ -522,6 +566,17 @@
    "category": "psih"
   },
   {
+   "title": "My Library - Harvard Business Review",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QX0ItWjNPaUdUalZud3lZdjZlV0ZHa2ZvbVBHU21DajFaa2JONHR6bmFiSGRHUDBlSVJfM3RsaGVZY2ppaTZVaVRR?oc=5",
+   "date": "2026-12-06T16:11:55+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Harvard Business Review",
+   "id": "7a3f7a2d8e39",
+   "source": "s26",
+   "category": "leadership"
+  },
+  {
    "title": "AI in Clinical Practice: Practical Tools, Client Use, and Ethical Decision-Making",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91QnowZVNobFFsTVBaQnprTDRuQ2g5YnBEcXhxUU1yWDFieWZRNzVRaFd4Ujd1aHVQMHp2dThfTjQ1LTJJZHpGd3Q0WUkzT05wc2xfdDY1YnFvM3VhVjc1MURORGd6aF9DVkFScA?oc=5",
    "date": "2026-12-06T15:38:38+00:00",
@@ -542,17 +597,6 @@
    "id": "4723f1a238ee",
    "source": "s0",
    "category": "psih"
-  },
-  {
-   "title": "My Library - Harvard Business Review",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9QX0ItWjNPaUdUalZud3lZdjZlV0ZHa2ZvbVBHU21DajFaa2JONHR6bmFiSGRHUDBlSVJfM3RsaGVZY2ppaTZVaVRR?oc=5",
-   "date": "2026-12-06T14:57:52+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Harvard Business Review",
-   "id": "7a3f7a2d8e39",
-   "source": "s26",
-   "category": "leadership"
   },
   {
    "title": "- Harvard Business Review",
@@ -673,6 +717,17 @@
    "publisher": "Zile și Nopți",
    "id": "8c0e2ce3c350",
    "source": "s32",
+   "category": "ro"
+  },
+  {
+   "title": "Ministrul Sorin Costreie, la Gaudeamus: Avem nevoie de copii autonomi, cu discernământ, care să înţeleagă universul",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU0luUVkwdDV5dXJjaUtjS1lUT1JRWlZySEMtcktfSjY4b1l5TjFmQVRUVGJXYnBDQkhGLUZhUmpONkhWWEtDZEZHaFp6WVprMFNGUlpyR3pZSzN6NDdoSV9VMWZVQnlmbkZkaDJodjVnTDVXbVlCNno5dTFxVEtaVGZ0RWJCaDVqR3V2Nm9qWjlyMFZ3RjJab3oyY3E2d1FONXFpMGExMWdONlQ3YXdDY3lPUlhLcm5pQy1ZZk5EeXd5Y3VRanNPQi1tQlhMLXBhaG1BY19pb0JPTDRqSE1UWg?oc=5",
+   "date": "2026-12-06T12:08:52+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Stiripesurse",
+   "id": "0c4e674e9bb1",
+   "source": "s33",
    "category": "ro"
   },
   {
@@ -951,17 +1006,6 @@
    "category": "ro"
   },
   {
-   "title": "- British Psychological Society",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVEg3clN5Vm5rcEd3ZlB3MzhkMFZvZE13WDNTQ1hsUldSRTZPb1ZnZmdYcVNMZzE2Z2dONW1xdjhZenVMNHhIQ040S0xHNUY5ZExxQjR0T2t6VFJ4QWt6TTh5eTB0TWZ6Z0V1VE1adDZMM3hfemw0RERET1RKTlZNWG45S1JRaW44MGlKeTlBVzRiNmpUd3JhMXpSQzFEQk8wTlVpV0ljUUxRTFpvczJ1VHpBbjhiWDk1N1NQbTY0ZHdpYlBnTDlXT1dzYw?oc=5",
-   "date": "2026-12-06T07:17:39+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "British Psychological Society",
-   "id": "ccc1810310e4",
-   "source": "s7",
-   "category": "psih"
-  },
-  {
    "title": "Importance of Exercise: Benefits & Recommended Types",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jTUxOdmNldmZ4UzdyUWVjc1padTQ2dm9DSEV6NnZITFR0TDRCSmRBT2FJMWRUQ19BWWlJZjlQQUxXM0IxeENrdmYxYlljMWN3MklhSHZCeHk3TDhoRDlzSXBDN2owNXlsUEtGUEtvWW9lMVBJMlJQclhn?oc=5",
    "date": "2026-12-06T07:14:32+00:00",
@@ -1182,15 +1226,15 @@
    "category": "wellbeing"
   },
   {
-   "title": "Next Maritime Promotes Anthony Beales to Chief People Officer (CPO)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcjVmeVU0X1oxRlRkSkJfSERwd3p3dzB1S3lCVzVwbk51b1hfTzhLYWlKZlpBeHV2V1BEOTR1NDM4QnJlZVVrNlBXUmg3RENxU0ZlR3d3Ujczb05fY19Ya1RsX2lNU0E5VjZRTkNFODk4d1ctX1VXbVhZUGdkQXFtQ2R1UUdaZG9BeXN5WFZR?oc=5",
-   "date": "2026-12-06T02:50:43+00:00",
+   "title": "Сe spune Ministerul Sănătății despre cazul de la Soroca",
+   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNTVk2dUJTMzB6S1BudEpXcEhtVy1VUTFZMVk5WE5iYjJBZ1RaUS1WRHZwQmluajB6Ykpsa0ZEaFFkcE5mUWJTbHlfaDhTRHBLS3hTSzBjXzdrZHVWcmx6bGpmRzZ5cTIzdlpEd3pyajV5b1FyZWtKLXpNSVY0Q0ZNdF9tU1BTWVp4VXd6VVFxaDgxUWZ0WjhlNGtlZy1nTVdFVS1UajB1dUl2WHhWb0NQSExSQVpSVGhadVNRWm5LVVVNLU54RjJmQkh4NmR6NWxiUkF2WUxGdV9fd2JSYy1ObGtJTUNhOUNjWHo5cFNtejMySXBzQzlJRTZHSXBoNklnMDYyWDVfNW9rRVp4eUgwTUZnUkpVdndzUHRXRkJpd1JocC0wZEU1SWloYzNXV2ZYSW0tZnYybVVXeWNRR09XbjFQYXpzTE0wV3VObjBSQmlZRVhtTWU5bkpQdjhPTVdkTlJIZUQ0OHZoak16dHZYb1VPU1ZsNnVTRUhRSHZJZEVJQVJ5dlFuMW5SRkc?oc=5",
+   "date": "2026-12-06T02:21:20+00:00",
    "summary": "",
    "author": null,
-   "publisher": "https://hrtoday.in/",
-   "id": "f3d672ff3da2",
-   "source": "s21",
-   "category": "people"
+   "publisher": "noi.md",
+   "id": "a029d6a72a69",
+   "source": "s36",
+   "category": "ro"
   },
   {
    "title": "Adelaide Oval receives national recognition for workforce development and training",
@@ -1523,6 +1567,17 @@
    "category": "people"
   },
   {
+   "title": "APA Style Manual",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9QNnlEcDRwMXNHc0l6NTVyNlFneXdUUkhlOEZVY09hQVMyWXNsWlRKNlBYSWN0YjZNVlFhYVBRcVB4QQ?oc=5",
+   "date": "2026-12-05T21:46:55+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "American Psychological Association (APA)",
+   "id": "572d195b4589",
+   "source": "s6",
+   "category": "psih"
+  },
+  {
    "title": "Psychology says believing in online shaming isn’t just about justice — it goes along with a much more self-serving payoff",
    "link": "https://www.psypost.org/psychology-says-believing-in-online-shaming-isnt-just-about-justice-it-goes-along-with-a-much-more-self-serving-payoff/",
    "date": "2026-12-05T21:00:52+00:00",
@@ -1545,14 +1600,14 @@
    "category": "psih"
   },
   {
-   "title": "Сe spune Ministerul Sănătății despre cazul de la Soroca",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTnZOajVBX3llMjdOWi1fdXJWZGg2dkU2MTcyUV9Wc0pFSnY4UEtTVjFZekt3SmNiLUpuajJfVGJRNGJtMWFzZFdvb0FZeFFzandfdDBCdGVieG5jOUFwU1JDQ3JjZUJqaHh6dUVXMjdGMGRyaE1MbWIwX0l0NjVnRVZ5TWQ2c213LUxsTXVRZE5xREU3S3dwU2hSX3EzMUZ2QjYwOEpodXkwejktUjY2WHJnYnJucmNmNXhvV3dtWUZTTTZoOUhldV9TV251Y3A4dUFiU1R5MFZJZTkyaUdueXEwX21uanQzdDhoMnlJaE5ObDNMV3hVNzY5VGFXbEg3RHlnUUQyTmU5Vi1TeVEyQ1hfcFBxMXN0Y0NpMW1FbC1qbXZ0V1hmNW13NEs?oc=5",
-   "date": "2026-12-05T19:54:09+00:00",
+   "title": "Arhiva video - Pagina 6910",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82V2tyeTNQQ3RBQmdaR01GR3BVcGFVN0k2M0lCaFJtR1BYTjl2WWFSb3hOWFNoTkd4VGE2S184Q2hYdDRON0pYc2plMS1sMlBreHR6c3A1aEVhcjQ?oc=5",
+   "date": "2026-12-05T19:59:35+00:00",
    "summary": "",
    "author": null,
-   "publisher": "noi.md",
-   "id": "88b5a0760d80",
-   "source": "s36",
+   "publisher": "Stirile ProTV",
+   "id": "38b6a127e679",
+   "source": "s33",
    "category": "ro"
   },
   {
@@ -1708,17 +1763,6 @@
    "id": "bc34b6213261",
    "source": "s2",
    "category": "psih"
-  },
-  {
-   "title": "Polonia: Sejm-ul respinge inițiativa populară privind vânătoarea",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXc2dXhUX3BlWXd6SVR0NmZlT1I3Vno1VlRDUnI1ZG9hbVNoT25DM1BGZW5yZjFfdU9Xank4NnhGQV9wZlVPY01na25WZC14VjhqRHJNTmxEcFhTV1VvSlc0TzNHNkJ4cjlhaklMcl9ad3NWSTM3YXZrS0NyZkowckhudkg4RWFxdUF1TWNpTQ?oc=5",
-   "date": "2026-12-05T16:30:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Wild beim Wild",
-   "id": "a76156bdfc02",
-   "source": "s33",
-   "category": "ro"
   },
   {
    "title": "Sf. Cuv. Sava cel Sfinţit (Dezlegare la peşte)",
@@ -1941,17 +1985,6 @@
    "category": "ro"
   },
   {
-   "title": "Piemont: planul pentru lup ar urma să permită uciderea a până la 23 de lupi",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PNlVWcEdLTEpPaTJZbDhhX3g0VHhRWGF4TEdmaGF1cFhWZkRZS21yUEdWcjA0YWZMV2wwN0h1aFFrX2RYc1gzeVQ4cmZuUVNIOWJvREE2UTl5Rnp2SzRQR3l2a2NBTGdIc1dOMlVEN0JVZw?oc=5",
-   "date": "2026-12-05T11:30:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Wild beim Wild",
-   "id": "081326f30884",
-   "source": "s33",
-   "category": "ro"
-  },
-  {
    "title": "Din Zalău, în lumina reflectoarelor internaționale: Andra Breje cucerește lumea fashion",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWZCVzlqMnc4ZmN5R0tqZzZndjR4OS1tdm45eXd2cjEzakwxOVNFWEhyWnpORFBqMi1kQVl4MlpHcXl6bWoxeDItUXVVM3VERVVWWEJ1RUtGZ1BhVmkzWHpLa3QwelBERGE1ejNIcG9KZVJjZEVoLXAzWUhtQ3Jza0tFdnZhWll0cDRGYnd2YktTRzlET2tHQUJfUE5WTXdOVnItOUlKZ3RRYmRBYkVkdzZ0RXR6OTlTdGJsT0pB?oc=5",
    "date": "2026-12-05T11:23:47+00:00",
@@ -2003,17 +2036,6 @@
    "author": null,
    "publisher": "DCNews",
    "id": "a268a3932746",
-   "source": "s33",
-   "category": "ro"
-  },
-  {
-   "title": "De ce amâni ora de culcare deși ești epuizat. Explicațiile psihologilor, de la „protestul minții” la epuizarea voinței",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPODJHa1dVSWNBVGI3RTlMVjJzbndzVnJiWlpaRjRMWE9WWU80dzhkMExXelVma0thX0p1cDBhMXdlT2hQSWZrQng2QVFET0xBcjFZbzR2OV9RcTlrYUJ6bkEwN3lfWjhNa0dsaXgwZVdPUVoydXhfTGlGUE9oV2xBMXIyWENHc3RzZ25NX2U0dk8zY0xDVXJGWXNhQ3FoeFh4ZE9qT2QtaDY5WTF3S3ZPWjFqSWJybFdvOG1TMVFHVUtUT3RVYmgxYjg0akVNWTJBc2R2STBVYWVNZHhnRHc?oc=5",
-   "date": "2026-12-05T11:02:59+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Găzarul",
-   "id": "5a5cfbdba139",
    "source": "s33",
    "category": "ro"
   },
@@ -2260,17 +2282,6 @@
    "category": "people"
   },
   {
-   "title": "DGASPC Sibiu scoate la concurs 37 de posturi",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMEU1WTBwajVMT2RsUWh4MlpjNVMwTEtiS2thSXdCZ1FQbTl4ekkxWW51M1BVMk1vZC1ZTU9ONjJwZlI0ZDZIMkI2aV9CVXl0YmlkTXdQVG5EWW5RelpZV1FLRUZEdEZfcUJUbHZ0YzJ5MFM4Um9MQnhoNTVBVllvdFUwcW5ha29CbFFta1BIakQ2eWt1RzJZZ1Vxc0JHdWhHWEZZa3ZEbG1SYUpZMkd1Nkk0UU1DQXlFSGZ2Sm1hQ0ZlRDVJdTR2T1Q5ejNENE1jbGNPOQ?oc=5",
-   "date": "2026-12-05T08:11:04+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "SibiuNews",
-   "id": "b5d941e34ed4",
-   "source": "s33",
-   "category": "ro"
-  },
-  {
    "title": "Piața muncii din SUA a scăzut în noiembrie și pune sub semnul întrebării noi majorări ale dobânzilor de către banca centrală",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ0lqSjRuQmRfUFNoS2k2NDJSU1Q0VVUxUHB5Z2hBbThCb05zZEs3SWpRQy1wRWhSWXlPZjdKTm1ULWtYQUU2U2d4WnMyMndKMU9EMEJnMk1nTUlvN0xKcGVWNENkenB4d2NQVXJPY01XU0hGZlBmd19uajZ0cGhJblZwV29DY0NuRFZGakhaOTVXSXVva29NUmxLa2xSeTM4SnFOMUxubmJORGJ2eHN5WTBvUWl1YzNDUEJDQzRCZFk5YjVOaF9uYVRVTjlwVWVMTEllVEZJakNSNmFSbThiT3gxbXhhanR6WTB0LXV2bVNpSUlDV0E?oc=5",
    "date": "2026-12-05T08:11:00+00:00",
@@ -2324,17 +2335,6 @@
    "id": "e380aa1f3e85",
    "source": "s30",
    "category": "ro"
-  },
-  {
-   "title": "All Healthy aging and longevity Articles | Page 319",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGxfQ1A4LWdBNEVJUTY5a3A2Um1aTXhndU1OMFhWc2hZSGhLNERCYWM1WEktV2Q5LWpaZzBJa0ozbTgtSzNheUs2dURWNHpkQzFaRF9SSkRfeGwwR3pWR1BMUmp2RHppQXUtUFR1NTlaYUFnaW9sWjlNdEM0UFNaUkZ5RQ?oc=5",
-   "date": "2026-12-05T06:44:17+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Harvard Health",
-   "id": "aede84371a06",
-   "source": "s12",
-   "category": "wellbeing"
   },
   {
    "title": "All Mind & Mood Articles | Page 146",
@@ -2469,6 +2469,17 @@
    "category": "ro"
   },
   {
+   "title": "Este din nou la modă acest obiect vestimentar, care acum se numește pretențios „balaclava”. Mai țineți minte cum îi ziceam noi?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVkzYkVqUTJUS1lVTWMwZEZyV0tqY1RHSHpqLXNSVFdTVE55cm03Xzg4ZnhsZlA2VUdKYnhpVDVaUlpYMm1BcmRPZllMX1J2YkZ0elg4eVRWT0gzQ0FhMHVUTERtdVhheUtKcG9zWVJvcnFyOUxNamdoSWRKU1VoZzJaZUxvN3V5LU5tZWpMSmMxS24wc3lBUkhPUlc1by15TS1BUV9iWjlPZTlUMWdlVU9n?oc=5",
+   "date": "2026-12-05T04:18:00+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Republica",
+   "id": "9fbd2beef5f8",
+   "source": "s37",
+   "category": "ro"
+  },
+  {
    "title": "Am „spionat” o galaxie îndepărtată și am realizat că, de fapt, priveam în urmă cu 45.000.000 de ani",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGNXT0NRQ3dMc1VWSUZ6VnJsbHluYXJaR1c3ZjkwQlVOSk5qdXZKNUlkbko5Q0NFMndVdTE0bkRsRTVFS2ZCVm5WbzgyMWVOYURHQVpVbFJoTFYyNkpEOXp0XzRQYWUxSEVuYWJySjZmN2J6Tmx6bW5XbmpVQmR1aTAwQmQ3WmlnUFpNQlROSExpSi1fS2ZCRVVqRS1UazZXUWNPVHdoRVdaNDFJRkVkOG9zTkk?oc=5",
    "date": "2026-12-05T04:18:00+00:00",
@@ -2566,6 +2577,17 @@
    "id": "aa3c1685fd42",
    "source": "s12",
    "category": "wellbeing"
+  },
+  {
+   "title": "IOI Clinches Double Honours at HR Asia Awards 2026",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclpqTDVDM25EMDNaN1N1YWxHVVNhTXRRYXVDazJzMXR6SWVuTWJtUk91anBnN0ZvRC1sMEJ6MjE4aDhHRnk2dWNWTzFySEJRWGY4T3U0Z0o4LWpWekZVTkZ1eHlHQUtYVVV3THhTQUtIMGFtNm02cGdZZUFZWEdhMWlaWTZ0anZfWWxnWUNuMnN0QjBVeGQwc3NtZFc0ZU9NQWhiX1VwaXVvdnd2NlE?oc=5",
+   "date": "2026-12-05T03:46:21+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "markets.businessinsider.com",
+   "id": "db9e785dd4d8",
+   "source": "s20",
+   "category": "people"
   },
   {
    "title": "Va majora Fed ratele dobânzilor dacă piața muncii se deteriorează „îngrijorător”?",
@@ -2920,17 +2942,6 @@
    "category": "psih"
   },
   {
-   "title": "The Sanctuary of Innocence: Why Psychological Safety Is the First Sacred Covenant We Owe Every Child",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdTdWSFN3cXR5MEE0ZU1jdzNRdWg3VE5LWFd0ZDdDbWxBY1FLbW1OUzBuTGl2UTdKMzBzQXBxMlhaVlBSR1lVRVFoeWdHS3lCRnZfT2lWc0N4UWxELUdmRTRmRktSOXlWZGNnNE4wNU1ucTE2YUZYTm41Y2FteGJJbFZ5R3lfSjdDTnpGLUp3YmRmd0ZYb1dBTGlnNFd2SHM2Y1Mtakp1NTExNmdzWGt4akhGdm41V3l2Wnd4SUZIc1hsNURYcUVvag?oc=5",
-   "date": "2026-12-04T21:49:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Vocal",
-   "id": "4f45e60118e1",
-   "source": "s29",
-   "category": "leadership"
-  },
-  {
    "title": "The Problem Beneath the Problem: Trauma-Informed Eating Disorder Care",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80NGF6c0JqQ2hFMkFPMGpWSmpEQl9GTUpBSnpQSDFFcFMzLUZaRXJ4ZWlFcld5bENUbHRjYml1NmlWR25KcjlzeTNLNnNnWU40Y1JhRUhFQ1pfVXpjY1JzVl9lbGNaWDc3dE9uX05naHIwcUR6S0RsMHRfMA?oc=5",
    "date": "2026-12-04T21:45:30+00:00",
@@ -2953,6 +2964,17 @@
    "category": "psih"
   },
   {
+   "title": "New University Comic Brings Menopause in the Workplace to Life",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1FxTFFSQk5zQkp2R3pMNXJ4bzlBNFUxOGk4Z01ZMXQ0Z1gyYk5fVERCazdjU0dwN0F5VVBfNDczbVlGcHRrQ2hjajRIRTZPSDhwZTVDbVBtT1lMeHlzX1JlRVlrXzVaV2FSempXdURBRGQ5aG44cnBvaHhMem9pQU9tQmVCck1hY3VvNQ?oc=5",
+   "date": "2026-12-04T21:24:38+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "HR News",
+   "id": "a260c1bfddf0",
+   "source": "s20",
+   "category": "people"
+  },
+  {
    "title": "N-able (NABL) chief people officer Pai sold 6,405 shares at $5.51 each.",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1JXX0xfWlctXzQ5dlhRc1Zwb0MzNXVSc0FTal82V0JzcFJ3WXhUaXFNdERjRTVMMERndnBPQ3FYVndCODZBRnlQRGJpeFc2QXNCem5NRWVyLVpZbGJNQU1LVDJnOFhlcnBWQ0N0MGNISHBud0ktZjhGdUtoTlNkREI2eXJkRHpVNllnalZZRW5ROWQ2WnFHTlVsdE5oa1k3Q3lyaHJBWQ?oc=5",
    "date": "2026-12-04T21:06:05+00:00",
@@ -2962,17 +2984,6 @@
    "id": "982e9a2cb698",
    "source": "s21",
    "category": "people"
-  },
-  {
-   "title": "Psychology says getting a dog for your mental health misses what actually helps — mood benefits only showed up alongside exercise",
-   "link": "https://www.psypost.org/psychology-says-getting-a-dog-for-your-mental-health-misses-what-actually-helps-mood-benefits-only-showed-up-alongside-exercise/",
-   "date": "2026-12-04T21:00:51+00:00",
-   "summary": "Dog owners tend to be healthier and more active than other people, yet two studies suggest daily leash walks aren't what explain the perk. From mood to physical vitality, the payoff is tied to the movement owners do on their own.",
-   "author": "PsyPost",
-   "publisher": null,
-   "id": "617ddfda8231",
-   "source": "s0",
-   "category": "psih"
   },
   {
    "title": "Active participation – Conducting inclusive health research and prioritising participant agency",
@@ -3096,17 +3107,6 @@
    "category": "wellbeing"
   },
   {
-   "title": "Zi de Zi cu Veronica Scorpan | 04.12.2026 | Piața muncii din Republica Moldova",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JaWhvQ3hBUjhjUWRDTWZqSzI5WWo3THpIQmRETFVSTTB3alFVMU9GelNGOEJidmhOZGhNaE9PSGJMc2pLNncxb0VR?oc=5",
-   "date": "2026-12-04T20:20:31+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Radio Moldova",
-   "id": "542838abe33d",
-   "source": "s34",
-   "category": "ro"
-  },
-  {
    "title": "Acoustic 'paint' uses tiny air pockets to reveal brain tumors on ultrasound",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZXNHbzZuaFZaODRGZHdtbVMwQkhsczFrSlFnWW5EbFpzdzlCakVqekZoendzeTZNNHJDUEJ6blhjRHRrbUZHQ2VNWlVCT3VZZUkxOWI1elN2b2pLSG43ZUZMVEYxd1ZtRllPUkpLM3RVU2xmMUFEazA2ZW1LV1B3MnB3?oc=5",
    "date": "2026-12-04T20:20:08+00:00",
@@ -3195,17 +3195,6 @@
    "category": "ro"
   },
   {
-   "title": "The missing step in workplace reporting? Researchers call them 'buffer spaces'",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSktlNlNiZlAxaS1raGZqQjFwdUozaFg3T2RHNE5Caklhalo3OU5jcWhmejBQdy1ZbUYwYnE3RS1xSTM0OVl6aFJOSV9QOWY0b09FckRyY3RfZzZEZmdkak5TMzQxWld2RDBSWVdkRW50a09WLXZYbW9ET056Y1pZWmxFNXUxdndfSTZ0ODlWQ3NqMklaTUFIYzBER0c0UGFzVmVtTFVFM05TVUtGQVdOOWszT0lwdUdJLXBMRU1lcjlweC1uTnhyQW50dGNqaDJpTUdFajJ2WVpleU0?oc=5",
-   "date": "2026-12-04T19:26:06+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Human Resources Director",
-   "id": "550417ff0e0d",
-   "source": "s20",
-   "category": "people"
-  },
-  {
    "title": "Ministerul Sănătății verifică siguranța pacienților la Costiujeni, după patru decese la Spitalul de Psihiatrie și un presupus viol la Dispensarul de Narcologie. Ce spun angajații de acolo - VIDEO",
    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNR3hkTTByN21TbnlOUFVETHNOZTZ3NUNuWVVvY1NiVHJUaklDc3RuSm1NTU4wbk1PM0kxODBsS3c2Vm5WenNRTS0ydXNPSGZKd1dwWkxfS1dEMUNmZEd5Zk5wcThab0xFNmFzb2Jnb0tLUjRiZTdvdmlud0p5Smphejd6Z21fdDJQT3k5UFpHeS1CTlFubVdVVDI1bFlYT3BULUstb3Z5TDdrRWlxNmtsZU91N0ZsckQxcGlxRkVaeHpMQ1pOZ010MWlZMHc5QzlJUlJuMG1yY2hVOENNd213SDU4eUNDb3ViTWlSNmxRS3poX2VaQ25zMDc2REdkaVR3MDZydnNDSTRYc3V1YlpzQllFWGZVMWwzMUJOU3llWEd1SVFBMjlkWHNXTy1SdVdwTWpNUDF4NHBWeXlGR1FRXy1FUktVTTFBeTc5S3RRUnJKTnJBaEE?oc=5",
    "date": "2026-12-04T19:10:00+00:00",
@@ -3217,17 +3206,6 @@
    "category": "ro"
   },
   {
-   "title": "Ankeny workshop helps central Iowa employers talk about mental health",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekY0d2hDczVfbno2YUIwbUtCd3Q1bmEtWlJGRExYV0s4a2ZOU2NXWnFxbV84czVCbzhlXzFBQnpobGZlVmJOVU12MERVSlJmb2Nha0o4VDVsc0pJUEt1UGpzTTlhV0JXMk1OcFg1UmsxOEQzcnlMdml4UHBrbzVIbVN5cHJueTViUHBtVE91Z0tSTnEzZDI2LU15VU0?oc=5",
-   "date": "2026-12-04T19:05:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "KCCI",
-   "id": "a936faeeec06",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
    "title": "David Holtz - Harvard Business Review",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51amtlV2lDYkJwU3N6RnlaTzNfNE15WkZjeERuS0Vjd29ZTzY0WHMyY2Z6eFJlaXFqcnNJWE9LaDVveDFCMUxTWlVHZTJtdlA3UUN3?oc=5",
    "date": "2026-12-04T18:52:14+00:00",
@@ -3235,17 +3213,6 @@
    "author": null,
    "publisher": "Harvard Business Review",
    "id": "a6a54a01ae86",
-   "source": "s26",
-   "category": "leadership"
-  },
-  {
-   "title": "Orders - Harvard Business Review",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCalNESUJmdk0zQTNET1hENVJqRG13MVByak1CdTV0OHJDTFNueGEtMXZIcmQ5cTZNX25lMjJ6YksxY1QzdU1CSw?oc=5",
-   "date": "2026-12-04T18:42:39+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Harvard Business Review",
-   "id": "eea33695f681",
    "source": "s26",
    "category": "leadership"
   },
@@ -3481,17 +3448,6 @@
    "category": "leadership"
   },
   {
-   "title": "APA Style Manual",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9QNnlEcDRwMXNHc0l6NTVyNlFneXdUUkhlOEZVY09hQVMyWXNsWlRKNlBYSWN0YjZNVlFhYVBRcVB4QQ?oc=5",
-   "date": "2026-12-04T17:18:20+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "American Psychological Association (APA)",
-   "id": "572d195b4589",
-   "source": "s6",
-   "category": "psih"
-  },
-  {
    "title": "Culture and Ethics: The Final Bastion of Organizational Resilience",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZm04cWZnVHdiMkhMVVFfdDRmamYycy04bE5rQkNzMHZnZXl1ajRNWGVUazVLdnAxcGFtUHRFWExwcGJNYl8wSDJUb2NGYno5TmhlaklSeVhIMlRlWng3MjUySHBvUWdqSk9iX2c5Tm5Ra3FIRXc1cUxNem5HT2RmSUtTQWFlNkY1RDJMRVQtVjRRbWgyMW1hU2stU29vU28?oc=5",
    "date": "2026-12-04T17:12:42+00:00",
@@ -3657,17 +3613,6 @@
    "category": "ro"
   },
   {
-   "title": "Anusha leads workplace mental health session for NHA officials",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2hUUEFDX1dvZ3hhQ0FHbVJUemhaamRtU2ZSUVpfbjM4a2NuQ2pVUmVlckd1TDhjUGNzUDluNk9PTDl6OEt1cWFUVVc5Ukh2YTlQS3hIZDJDbTNKRjRvWFhscjQ2MXFTUmNZYldBa1JGZjNuM253cWhGWE11RDg1bF83d050TmE4dTBjOFJqVno5X1I5UTJydW9xRHUxc0ZpSC1OMzRkZFJ2SGpy?oc=5",
-   "date": "2026-12-04T15:25:08+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "United News of Bangladesh",
-   "id": "f6564ef6f0aa",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
    "title": "Red meat myths challenged",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHQVlGZUUzTWJBSXI1S0FnNDI3N3BHRWd4RWRSTTdRMFRUVVRsd0t3WEY5cHdPSzVkT3hLenZ2bGdKS253YUFuallJOUJxM0Q2YVUxNDQ3WlRxX3BSWWUyamVkY29PNk93R0E?oc=5",
    "date": "2026-12-04T15:20:06+00:00",
@@ -3698,17 +3643,6 @@
    "publisher": "Vietnam.vn",
    "id": "505061d57b55",
    "source": "s36",
-   "category": "ro"
-  },
-  {
-   "title": "Companiile românești pierd mii de ore anual din cauza sistemelor neintegrate. Experții recomandă digitalizarea proceselor pentru a evita costurile ascunse",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPeUxZUGFQbEZ0R1ctNWljLVRpczhkbVV1Q1hJZXRNd3ZUM3F2TmVHb3B0S3VfTlNBRkdrTFRxNHJacF9wLUFhNGJCcEJnMXpmWjc1UkU5aGpmaldid1ZkM0VrUDg5YllORGtERUhfRUlHQllBWHNndHZNN21YWjA1WGhDQVZsQkNSYk11bmRDcE1DU09HTW90ckw2ZmxRSVk4TWJldkttOXZvWHp4SEhuaGxaMG5nX005MjBsTVpqX0twYk1zazlRbkZKRVdnbXVHVGczV2NSODZBWkV0XzVnSVQ0M2lBNWJvT0NZazdocWFUZUVXVlI2Zy1ZUGpWR181N3Zvd0hrbjJMVGJnM3NaZExhTTFoX3FsV280?oc=5",
-   "date": "2026-12-04T14:49:14+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Stirile KANAL D",
-   "id": "dac6326f5de4",
-   "source": "s30",
    "category": "ro"
   },
   {
@@ -4039,17 +3973,6 @@
    "publisher": "Revista PSYCHOLOGIES Romania",
    "id": "c5dcf32bd196",
    "source": "s35",
-   "category": "ro"
-  },
-  {
-   "title": "Utilizarea GLP-1 se orientează tot mai mult către tratamentul obezității în Europa",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY3NPakdycFNoNG5nWEJDMW1oaGsyVUxqZUowNXpNVGtXMlFCeE10RU9UNlZEbHdfS0dnLU5TVk56N1JxYzhvUkoxY1BJbmc3RmNCY3B0a1IwaGo4b1dKQUZFOFU4RWJEd1F0WktqOHpFdml5anhKRTBUT05MaThHSmR0YWdmWFQ2WjAxTEZZOGt6TGRGVWNfRUJ1eDAyVlVqbjBOckJlZGhIMFgyNDRMOFRNTFNzSHBfX1E?oc=5",
-   "date": "2026-12-04T12:43:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Viața Medicală",
-   "id": "83b96aebf5e6",
-   "source": "s37",
    "category": "ro"
   },
   {
@@ -4449,6 +4372,17 @@
    "category": "ro"
   },
   {
+   "title": "Cum s-a construit Bucureștiul modern? | Istorie-filozofie-psihologie",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdUFxOXJfY3RwYzY4M1lVbGI0cjVmdHNUYy1iQUdKYU9tdENhemJQdjdMckJoX0ZzTnFFLXFpRE56Y3l6cm0zN1hOZk1fQk5YUm5BVC1WU3VOeGdyX19Yb0hIRUR2dXpKYVhkWHdCSG1HQUo4OFFtdEdHLXM1OVVIM0VFUUphTUQ3X0lxTWEweHQ5MXctSE43QkhVakFQRzJZNlRiSnhtdUp2X09BWVRjMGtWcmpKeVR0T3QxemxkcU9fVnFMeDU3aXlQWlM?oc=5",
+   "date": "2026-12-04T10:28:22+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Radio România Cultural",
+   "id": "8d50ad858004",
+   "source": "s33",
+   "category": "ro"
+  },
+  {
    "title": "Ministerul Sănătății intervine după descoperirea mai multor cadavre",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQMGJKRVVVNDRvZ2JaY2VETHJBVldIZUsxV3hhMXVQcHltSi1xTldPa3c5UFpmZ014bjNxR0duRm1zc2RMSWlLTkV1M2luS1h5TzVrODZaRjdWMU4tSWdiQ25SM0x6M2oyNEU0c3haNVhtWDJtYnlEeHRQSTM3QS1RRE1RdEhrUXRJbmhuX2pIUzgybUJPdGRmSzU4aDRWd2RYOFl5ZW1FZ3IzWmpNMmROZGxlTjNTZmlGeEpnZXpLQnpOTXkzWEw4ZkZSM1BuVkE4eWNrekhFWmxBZEpmOEQ3LTZwR3BSOW9NQktEbGdnNzJnN1pyWExNQW9sSy1WZlJKZWkwaWdNNm10YXQ3elJyVnJ4ZWdNUmxUQ0NQRQ?oc=5",
    "date": "2026-12-04T10:26:13+00:00",
@@ -4513,17 +4447,6 @@
    "id": "f2b9d7b8ce7e",
    "source": "s31",
    "category": "ro"
-  },
-  {
-   "title": "New University Comic Brings Menopause in the Workplace to Life",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1FxTFFSQk5zQkp2R3pMNXJ4bzlBNFUxOGk4Z01ZMXQ0Z1gyYk5fVERCazdjU0dwN0F5VVBfNDczbVlGcHRrQ2hjajRIRTZPSDhwZTVDbVBtT1lMeHlzX1JlRVlrXzVaV2FSempXdURBRGQ5aG44cnBvaHhMem9pQU9tQmVCck1hY3VvNQ?oc=5",
-   "date": "2026-12-04T10:04:28+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "HR News",
-   "id": "a260c1bfddf0",
-   "source": "s20",
-   "category": "people"
   },
   {
    "title": "Number of zero hours workers at an all-time high",
@@ -4988,6 +4911,17 @@
    "category": "leadership"
   },
   {
+   "title": "Vestea bună: vom avea RO Wallet, portofelul digital de identitate al României. Vestea proastă: a început deja campania de dezinformare",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWxuZ09TTkYtcklWd0w0MmhjR0VFR1J5YnpiYjUwMFUwTF95dzUxSEsxU2laemp4Rm9JWEpDVExyX0FZYzduSUt0RWU1aFpkT1djWWtIMDBGUy00QUdtdVlKVTE5MkUtQW5HUVc2ZVppbmc0emt4MHVBU3o0dkd5bGxHcEw4TUhIWFkzWWdLTWJ3MGNfODkzeW80Y01BaUhsbWRnVkpVTjZreDVXR19YdzJtbWlCc3N2TkRKeWFB?oc=5",
+   "date": "2026-12-04T06:16:00+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Republica",
+   "id": "01f01869299d",
+   "source": "s37",
+   "category": "ro"
+  },
+  {
    "title": "Varun R. Kodnani - Harvard Business Review",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QN3k0MGFzNGs1WDF1eldHUTFmbWVyRWx0clhoME9zV2tCNEF0cUJGS25TMVR3T2E0ekR3TVR4TzJ5a0ZTWG1YSkhCQ0tSSGZOTC1QM1IxVlpyZTIw?oc=5",
    "date": "2026-12-04T06:13:24+00:00",
@@ -5153,39 +5087,6 @@
    "category": "ro"
   },
   {
-   "title": "Workplace mental health support requires more than employee benefits",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJrZGZqMzdSd1RqcHZFR19nSXd3MklqcXk2dzliUDEwYk52RC0wU1M0NFg0ODc0VnhlR19oaENYRUxlbzhXcWJaYXhMaXFfazktTVV4OHJ6dzVpVXg0U0hNamVrZVJmR2JHaWR5aTVUZ19jVWxSSkVaaG5rMXhYcC10RW1ZTi1jVW43Vl9GWnRkWHQ2WFZxVGYxYzZCSFVTaXBrSkFQVlJFV1k?oc=5",
-   "date": "2026-12-04T05:00:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "The Business Journals",
-   "id": "1198e04ddf6c",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
-   "title": "Workplace mental health support requires more than manager empathy, experts say",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2dCZzkxcTI5UU8tY2NwSjRCdE9qTmNhSVc5SFB3cTBpcHlqeDNsV3A5VGxZYVg4YkVobzRVS3p4M3ZVY1hOSDg5Q2lfNU1zOWVKd3hpRl93a2FBOUJPMWprVnRlZkEyR3pUR1pBaTVzWjRtWUxtZG90XzA0Ul9odTBYcmI2ejJlYnJsd0E5QTAxbG5iWm5BbTJzalo3VGoxU3NkbkVMYmU?oc=5",
-   "date": "2026-12-04T05:00:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "The Business Journals",
-   "id": "2e8bd2f5e9ba",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
-   "title": "Workplace mental health experts urge North Carolina employers to address barriers to care",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWjh3Z1hIZjhfX00wMXR4N2h5WGtJcXo0clJaN2k1cC1oUkduem4xZkRZd1ZBSkxjUlA4N0NIU2E1aGEzWkVGS01OUU0xTGJwOE5YbHZqLTctOEFmdDJpYVlYTU5sRWlITVpwdHRkdm1PVWxRR21xYy1zaVlHdjN3YjgtSXU4VjhIeDVWbXBHaXMzNHZaUHFSZ09WNF81NFRPUFJRY2NkWQ?oc=5",
-   "date": "2026-12-04T05:00:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "The Business Journals",
-   "id": "e47341c9e730",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
    "title": "New Strategy, Old Habits: Why Organizational Transformation Stalls",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVhBS1dsRWM0VFJuaU42M2dvUFQtSTd2Nnl0NnNQMXNQQ1c1M1BMQ2FxYnI2Q0NTM3doTzZObGZwZ3Y4ZFVEU0ZFZzlsV19lelN6S1N1VGEyMUVFSlJwcC1DelRXZ3RiTUtyOTNnd0FfeEJpSHpJcEJtMXJNcGlxMDJCMmpoaDVHek1uWUpWeVNlbEZwNmNfbzRMckdramFoSVdaWThzTUpOd28?oc=5",
    "date": "2026-12-04T04:55:08+00:00",
@@ -5286,12 +5187,12 @@
   },
   {
    "title": "Six GLICs raise living wage benchmark to RM3,400",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaExMS1gtYWZET285NWkzZzNlY3l0WHVkTFN6bnlCN2JvenpLcTc3Rl9reDZGckx4ZEJzVVBlSGFteWxRcFhyb1pJQzM5OW1NRDdpT1JpYWtDTVQ0MGpNLXY2X3VlN3FFVmFhOE9ZMUFxZXAwUWVLdWpyN3Y5WEE0S2lCdVNQbWVuMHVYWG5pY3hYcHF1dlZhQXlWbUZxUDQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUVFdWg2NlNSeHJNRzJwMDZXS01PWkxiTktXRzdteWM2TWU2ZWZ6SjhqclV6MVk2TGVxQ0NwR2tLRHRmMTl2WkpJbWpjM09zZEl6V1RSNFRMcXdrVjB4Z1FMQXdaNHRYSXR3b3ZVc09MSTFSS1NuQ0I1QXZnUkNHTGN0RzZYOG8tREN0NTk4dkx0SExRUFloMTBnR05IUzA?oc=5",
    "date": "2026-12-04T03:44:46+00:00",
    "summary": "",
    "author": null,
    "publisher": "KLSE Screener",
-   "id": "0bec9477cb5c",
+   "id": "faf1278b63eb",
    "source": "s20",
    "category": "people"
   },
@@ -5571,17 +5472,6 @@
    "category": "leadership"
   },
   {
-   "title": "Phoenix approves $8.5M for employee mental health services",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUM0S1lSX01MWlRoRnBFUHctQllCeWJBSTdjTEs4ZDdaNGM3enNVMzZLUVoyaVExTXU4ZlJWS2tYLVdfQUZTWjFudElJTEJMb2Q1SXdTYzl4VTJ6cEJOV1d5R0xJWGN3V2kzR2w0Y010VDF4NnBFblRTTDJ5LXNkR0xUTlRsajY0cml4ckFJV3YzLU1jajFuUC1pMzM3NXZpLVRoandSZDRqNzJNZ280ZGF1aldueEFZaEE?oc=5",
-   "date": "2026-12-04T00:00:25+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "www.yourvalley.net",
-   "id": "fbde2956efb1",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
    "title": "AI can tell whether someone is taking an antidepressant from thin air",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qWVEzX2N2OFVzOVliLVpIRHlRUWZsYUh6Nlp3TWpVd2lrZmFyUXRaUDIySzFwNzVKVkw4SEcydjYxcXl1dHZScFZlVWx1TVFJZWtfVUZXZWF4bS1YdmZORzdQdlhjQk1weldoclktRDFzUWhEN2dLZ2dB?oc=5",
    "date": "2026-12-04T00:00:04+00:00",
@@ -5736,6 +5626,17 @@
    "category": "ro"
   },
   {
+   "title": "Utilizarea GLP-1 se orientează tot mai mult către tratamentul obezității în Europa",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMnAtZWdFUW5OUXFYUE1nRm55LVVLeElyTmRlWXJ3STl1MGxBODc0aGlGYjBHS0VyR1ZaYTBIeXNlNWo5R0lSS19GVWYxRXROQ2o1eWtqTjVZdDB4OTJ2MWZWZ1RxeXgzcWlLeXcxbU0zUVhaUXkzX3BYcnBTNDhsV0gwazZRbmYzS3dBNnFLQ0NSM1oxSWFMeFQ4ZTN3a3dEUmFramdHcndEQVY0UDNlNlowWXNGemc3VHdXWUNLaUFkaTVjbkQtcw?oc=5",
+   "date": "2026-12-03T22:00:00+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "MedicHub",
+   "id": "11e3aca6491f",
+   "source": "s37",
+   "category": "ro"
+  },
+  {
    "title": "Wellness and Benefits Specialist Job Opening in New York City, New York",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XR0dWczNGMHNuZmQxbkZJRldHRUpjcExnTnJYQ1BRMm4yb0Flamk1NFZ4eXZQblZMcm9BS1ZaaE56TkZ0Y1BxZ1B5VC1ZV3NPRXBHVkRrSEZfZFJ1Zlp6VVI5Ry1PbVl3WVFvcmR4bThTQlhUdm4w?oc=5",
    "date": "2026-12-03T21:55:31+00:00",
@@ -5868,6 +5769,17 @@
    "category": "leadership"
   },
   {
+   "title": "Europa de Est pierde specialiști în AI. Ungaria și Bulgaria sunt printre cele mai afectate…",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQakdURE5KcnI3MnZ2Y3FqalpQNDdIV3R0OUhZeFJGbWFHbEdSaC1jTGpPaUtRZ0N5UTFROFdpTXdzSDRES3NrdmF5NzRucUhzYnZORUQ4clN4a3RRQzV2V0x6T1hybUV5X1ZFUk9HQXRfOGh2TlV2NFlLVTZZRWpmNTBZcngwN010UjhaamRCc3BLMUV1SjF3cnBPcUwtS0swMmRNX1hSYkVXZGRfa1ZabkF2Y2VrYWFMb3BBRmgteHNHOUVBU2lMN0NtVHJPV1V1aTVEdnAzMk52YVRGclZjMW1YUG5YZnBEeWhGS04xQjZaaFJiT3AxclJBQdIBgAJBVV95cUxNRGdOeHRhQVlDR2p5dFE0cEhQa0Z6WFlsTkd4a0kzeUFFMVFmWG43Z1BKTDEwTVNQV0xCRjR0UGczNFpJaHRETjdhTjd0cVVHSFBETHRZT0s0OHRSWTloWmdDd0tFTnk1b1ZtaEk5dUd5dk13eF9BTlZVRkpVR0RhSzlWT3dSYWF2THRtZ3VMZFd2ZzVQUkVNa0ktendqUGZJdG1aSDFydWk3RnB3LVJmakJMMWFrUkt0R0NZbjh5dmo5THZ4b3U2VTR6ZUktLWZKWWo2UnF1cW02RDB3WW9aS0EtRW5rVlhvSGtSTF9NOVhBOXlfaThpQlVBNWhRM0ty?oc=5",
+   "date": "2026-12-03T20:33:35+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Economica.net",
+   "id": "b611424ecb2b",
+   "source": "s30",
+   "category": "ro"
+  },
+  {
    "title": "Case Examples",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORW9QZ0Q0X3JoT09GeE1pZ0dUdlBNcXZWamJkSGI3SkhDdDRKaTdLdXpiektITHpOeTMxSThmVXYzbU5wenZQbjNxTGlUNDhlZ21mYkZNZjFDakFMUjU3OUUxdmdSQ2JyMWtBa1ZaRFVsTFF3dzYwODFhNXl6dmt2UHIybUtxc3l0UVYxS1pKcHZBempmUEtCcTl6OUlUSE5rZWc?oc=5",
    "date": "2026-12-03T20:26:38+00:00",
@@ -5963,17 +5875,6 @@
    "author": null,
    "publisher": "Ministerul Sănătății al Republicii Moldova",
    "id": "8c5645f7034f",
-   "source": "s36",
-   "category": "ro"
-  },
-  {
-   "title": "Patru bărbați găsiți morți la Spitalul de Psihiatrie. Ministerul Sănătății anunță controale",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYjJ4YnlaUTZZQ1c3X3VURC1GTS15MVBmUkt3eXpCYldsU1NmS21vVE5oWWxmbWFvOEVYQndhdU96R3VrWWptN2tXVWhERlFoXzN4Z0taLWNJWll1ZzdfZFQzb3VSNm9welFkOTlKXzFqQ0RNNElvNDlpWE15TVhxOFVGbUNXYThVWG9QREdiYjFqaUQxZEZyUmVjSG90SG1ENE1PaVZMRmxfWi1KZ0VMYW4zS2Q1MS1UMnIxbVg3TWFfWHloUDJNZGpJSlJwSmZ6Qmxmc3RPQ0ZSZw?oc=5",
-   "date": "2026-12-03T19:10:15+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "TVR MOLDOVA",
-   "id": "e7c0f0a8cd25",
    "source": "s36",
    "category": "ro"
   },
@@ -6078,12 +5979,12 @@
   },
   {
    "title": "Form 4 Sony Group Corp: Yasuhiro Ito (Chief People Officer (CPO)) For: 1 December",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWRGRW9QdGNZWkRhY1dWd1R5bU4xNW5Ga0xDN1h6a1JWQkFDYVgxWlNkT25SMUVWRkVHUGJCVHVtS1NDbVowRmNLS1JzVTd5NXM1NkFyVFZLRVlpQlhmUkJPM2FqX3JFWVQxa3k0M25NQjBkT0c2VUw4MTN1Z2tVWHdBbWgzQ2V4aFJKLXhDdnhTUXZOYWJIMVF3SWc4RUNteXFMODFGQVZXQVh1T2dVYkczYmdhUkNTTDU5T0d1N0J0SnU3bTB5UmR4OWYtc2NkRkE?oc=5",
-   "date": "2026-12-03T17:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLWtBUVFjYldQdlUwWk5JWmR3WWVSbEJuQU95aVlXOG5OX0E3cnhtSHdpVzh0ZFFqYUlkX3EyYl9QaWVfMkt6UVEzMlltVVFBVWZwTUpJOTltS3VvSGl0SU9wQmFuSGxNTHFDMERVVEQ2QjlmbHE0LUg2NGJnWTcxUEd6OGlmQVduYVFkVjE2YV8yM0JSV1ZNUW9adkRsQkhYSENUcnhDT0dnTEN2c0FBMGRlbm5YU3ZWUzFObHlVSU5Ic0FtMUh6aWdZXy02QWV5QVE?oc=5",
+   "date": "2026-12-03T17:49:06+00:00",
    "summary": "",
    "author": null,
-   "publisher": "Investing.com UK",
-   "id": "47d9f37ae9dd",
+   "publisher": "Investing.com Canada",
+   "id": "0a81bc82680d",
    "source": "s21",
    "category": "people"
   },
@@ -6528,6 +6429,17 @@
    "category": "people"
   },
   {
+   "title": "Piața muncii în 2026: Care au fost cele mai vânate joburi și cei mai doriți candidați",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORmJ5VlFzWGYzZzh3QkFmNGZhaVRxOUhCUjNPc1ZtaVVZblkwc2N3UHpBOVNSM3FCSXFVU0FpU2RDV0UwSkVvUUNaUTdZLXpJSlpyVjdNREVCbEg5UlVKVWNIUE1TMXJPODByMlc2T2RRaFk0Rm93Q3lGanBpd0h6dUFfUzEtNFdKZm5NUGYzMFduaDF5QnV0N2NiT1RsMEpDUzNrUlRHRERMUEJwSlBn?oc=5",
+   "date": "2026-12-03T16:07:27+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "afaceri.news",
+   "id": "562bd15522ab",
+   "source": "s34",
+   "category": "ro"
+  },
+  {
    "title": "HKS appoints Fabian Speights as Chief People Officer",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS29VSlFPZ0p5cHRvS215V1E3OThzVGlXUkF2cE1KV3RTbGFLdGhxRVFZaC1ONGlFVGMxZ1A5Q3lOaHAwR3JNdjlNQXkxcVMxdzF1SEV0NGg2QjEwX3lORkN5ZzI4TGFjQnJteGtjbkpHbTBnRmFwd2oxYmFEdVZnOA?oc=5",
    "date": "2026-12-03T15:47:14+00:00",
@@ -6781,17 +6693,6 @@
    "category": "ro"
   },
   {
-   "title": "Outlook Outage: Why you felt the relief",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnRBYURqcThCMU9yb2h6WWZUQkNXZ0ctWV9kM0d2ckZDY2E2ZjBJUFY0bUZzOEFUNzhuRlhWdnRsMmZHNUc4b013eVNvM0JLdnR6bDZOV0doeEE3anhwN1JHVUh4cmJweEQwUmRGSEh2Vk5jNWdnWkJaTVRITVVTNTQxQ2F2R2luTmZXMEoxbw?oc=5",
-   "date": "2026-12-03T13:53:53+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Fast Company South Africa",
-   "id": "46da85e84294",
-   "source": "s29",
-   "category": "leadership"
-  },
-  {
    "title": "Vânzările domină aplicările pe eJobs.ro în 2026",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcjlETnBsbThXSG4zZkJnX2czemNqUWRzU3doVWRGN2lRTVZfcTdNSGNKU0NCS1RNX3ZHRTVlOTZ4Und6MDVNYWpRV29vUEZONFJWQUw2MjVIVHp5bmNKekFIM1l1R0NVY3lBVUZOTnd6NzdUZFEzR2t6MGI0MTlUZHdlNjUxOVl1cWliNjhwZE5kQVItR2U1b2J1X3AxNEprTlJwampvc0hrRExhdjh4UER6V0NyQmExZ3dqSkNhYkVLa294cEpKREE1Y05pekdZbzZPZWpYZ19TWTc2cUNKQXFHZnhZaWs?oc=5",
    "date": "2026-12-03T13:50:17+00:00",
@@ -6814,6 +6715,17 @@
    "category": "ro"
   },
   {
+   "title": "How to Flatten Your Organization in the AI Era ^ R2701D",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSmNiVEo1SVJxLVBBQmFWRzFhRVhQNGwwQ2JUNDloYW1oa0xLUFIwMzJ6QmpVc2JqaFN5djNFbHN4R3hHcFNWNjEtX3phOFNYdl9zYWtNRTdsN2Nqa21MQ0l5ZmtTMDNJWFd6RjZFcmtZdUg2dFNyWWIxYWNnZXMySlFnR3YzMHJDcHlr?oc=5",
+   "date": "2026-12-03T13:47:12+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Harvard Business Review",
+   "id": "cfebae951d29",
+   "source": "s26",
+   "category": "leadership"
+  },
+  {
    "title": "Koralmbahn transformă piața muncii din sudul Austriei. Naveta dintre Graz și Klagenfurt durează doar 41 de minute",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WZUFLNk9MOXhpRGlBX2tpZ3VYdmpfZ0cxYXdzZElxZ1VyWTFsOUs3d1NwZTBZc3BMLTlWZzdNR3RMU3FtQUhNR1VqeHNVU0dmS2gzUEg1ZVlTb2RQanJiaGZmR2FiVGs?oc=5",
    "date": "2026-12-03T13:43:28+00:00",
@@ -6822,6 +6734,17 @@
    "publisher": "Mobilitate.eu",
    "id": "1dfb7b859b98",
    "source": "s34",
+   "category": "ro"
+  },
+  {
+   "title": "Andreea Bălan, dezvăluiri despre cei opt ani în care a mers la terapie. Cum i s-a schimbat viața artistei",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVmhBMjZxNnhyUURBaFRJZV9MR1AtaVVJa0pEdU4wUmU2MHZBY2NqMy1mSUZxSkhHd2lxRWItZ1A5c2lDZmkzZ3g4V2l4eW5ycW1OTDVEejdyTFVoWVcwc3JEZWNIVFFKWW9nTjQyOWl0VEZIZ3daYkV1N0NxblRta0pqVjVYVnc2aGItVklNcFVFY3BweEcyYzNlN0t5OXVqNTBfNm0tUHRtZ1NUYkpRUTF2NHFGaGFkbllfclY2cDN6WTlGanJtc3VJampLUTQ1YjdId9IB2gFBVV95cUxQa2FEamw4azZsUkFXWGtsdXdNRkZxMEhva05kdjJ4Zkx4SzF1S3RmcXpnWndCY0RmMHNOVXN0X0hWUXZWeTUwOTFDZllTWWd3TmswYXNiV05Ody1zRS1jNl81Z24wVUhhdnlmc2ZoblZUc1J1VXZvSXdZc0NaZWFTOGtpZThPb21ZeHJhcm5DQllJRWozRjJHZUJGRi0wdzVDTHFZNDJlQnRVZF9RSEtuQkE4Zk9EZWFYTC1NTHI4dXU2RThDRjc0Y1hTSEplWWMwWWloRTc0eUNyZw?oc=5",
+   "date": "2026-12-03T13:40:00+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Elle",
+   "id": "c9ca3629b1a9",
+   "source": "s33",
    "category": "ro"
   },
   {
@@ -6869,17 +6792,6 @@
    "category": "people"
   },
   {
-   "title": "Transparența salarială, între echitate și valoare profesională. Cum se schimbă regulile pe piața muncii",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVk92bUR4TWVWR2lHYXZydEppX3pPY0w5ZEUydjhFOFVtRzNsR0RqYm1UeHM4cllPSExtdzdYQU9OQ2NpVUU5cndHbGpzampmX0c5Q3UzbHNST1VpdzRSclR2QkxxdFp2dnE4ZHpoRTY0bXgzRzAxYWlKbWhVckI3T3JlZnRyLUMxb0ZMek1RbGE4R3RVelAzdXVheHBZV2xhY1EyQzV0QXNYdnAydExETzM2RG5CcXB2bUx5UTVQWEtEbG5Mb2ZqNUd5UDFwVlN5dV93aUN2cw?oc=5",
-   "date": "2026-12-03T13:30:04+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "www.revistacariere.ro",
-   "id": "48c0e252c422",
-   "source": "s30",
-   "category": "ro"
-  },
-  {
    "title": "Ministerul Sănătății a încurcat județele la concursul de rezidențiat / Un post de medic de familie din Gorj a apărut în lista oficială ca fiind la Tribunalul Cluj",
    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaHVYdUtHdERTU2x4QVdqY1pRQ21LRThGQ2l1UngwN0FrS2Z4RlBYc3Z4WnhkNzluMHRvR0JyY1JSaEt6aGRuMVBMMnBobG52Yk9SVGdDRFNVM185RGtFVDFHaEV5T3RzR3pEdThiWnZRNWZxQlpjakRnU3M3eXhlSVFJVzgydU9OM2RISmNrRmsyRmRRYkpRY0FkQUgyQkZjR3FQNk4yYWNaR1ItSFJqcUhHTzNEam5SV1YwTUVjcVQzbDFSN1lWWjUzTklnRjRJRFN4NHVURDVDUzk3NzRDZ0paaV9relcybFo5QVljUWd4c0NVWTdVb2xtc21XQTU1cDRLNlJacmFZY0xzWDRTS3FwVWVwcU45ZVFxNkRDWQ?oc=5",
    "date": "2026-12-03T13:16:46+00:00",
@@ -6922,6 +6834,17 @@
    "id": "07dbcd1d36ca",
    "source": "s35",
    "category": "ro"
+  },
+  {
+   "title": "Outlook Outage: Why you felt the relief",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnRBYURqcThCMU9yb2h6WWZUQkNXZ0ctWV9kM0d2ckZDY2E2ZjBJUFY0bUZzOEFUNzhuRlhWdnRsMmZHNUc4b013eVNvM0JLdnR6bDZOV0doeEE3anhwN1JHVUh4cmJweEQwUmRGSEh2Vk5jNWdnWkJaTVRITVVTNTQxQ2F2R2luTmZXMEoxbw?oc=5",
+   "date": "2026-12-03T12:53:19+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Fast Company South Africa",
+   "id": "46da85e84294",
+   "source": "s29",
+   "category": "leadership"
   },
   {
    "title": "Waste product from strawberries may fight Parkinson's disease",
@@ -7237,7 +7160,7 @@
    "date": "2026-12-03T11:21:00+00:00",
    "summary": "",
    "author": null,
-   "publisher": "Viata Libera",
+   "publisher": "Viata liberă",
    "id": "37ffed510da8",
    "source": "s30",
    "category": "ro"
@@ -7316,19 +7239,8 @@
    "author": null,
    "publisher": "Economedia",
    "id": "6fb4c624e4ef",
-   "source": "s34",
+   "source": "s30",
    "category": "ro"
-  },
-  {
-   "title": "How to Build Trust in Leadership: A Guide for Hospitality",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjh3aWdZRFFFS19FWENyWnZjSkpwSlk0R19xdjRobi1fdm5abVJ5b2ZkTnk0WnNBY3NzWkFTWmZVUUJJYlRTdk5fZjZnazNjUTdaSHBJY1dwMms5c3ZYeDRna01JbkV3VW9tamdnSmFLanQyNTMwMWVqUzZCRUpndHZhSHZ6eTVqeHh5ekcxM3FENndjakhPYmJ0OUtEMXJqLU9lTzNR?oc=5",
-   "date": "2026-12-03T10:25:02+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Hospitality Net",
-   "id": "c07f2414871d",
-   "source": "s20",
-   "category": "people"
   },
   {
    "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
@@ -7405,17 +7317,6 @@
    "publisher": "Evenimentul Zilei",
    "id": "ddeecae16a9e",
    "source": "s31",
-   "category": "ro"
-  },
-  {
-   "title": "Acces la serviciile medicale",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ21iNE1EVk9RSmRITno2QnNHVHg0TFVhSmJ0c1hFdVJCX0QyV0h1UkV3Xzhka0d3VDRtUHliYkt1VEVULVZIOUhzeFoySW1UUk1nWXZYdlhRaVhnaTJGODBWc1ZYOVA1UkN3RjJvdW5DcWFnMTUyU0J1aEhNd3Y5OUtJS21vb3Vld2l5ZUdOOWZzd3R3YXJQU0pZbDV6OEwzZGtwTHhoSUNmc2NlcTVmRHlzUjdFaVVYcnZSN0dJNFdWelhLMVJtTmxTenRMc1dNUUJXQkYxcmtSSllFVFBxQjJXVVZScmx1cDNqTUdvSXhiQWU1akREa0tENEhpQQ?oc=5",
-   "date": "2026-12-03T09:50:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Viața Medicală",
-   "id": "7257d90adf17",
-   "source": "s37",
    "category": "ro"
   },
   {
@@ -7551,17 +7452,6 @@
    "category": "ro"
   },
   {
-   "title": "Eurotest, o companie de stat fără salariați dar cu patru șefi",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTm1sU2o5MFNxMDQzTk13NmVtZW4xWDRtWXdzM2VPaC1Dd1psVUttR1BRWmotRndqREdwX0RXX2hwRE00cEM5WUtaMVQ2S0Y1d25SQmRFV1g5SlJmN3hnbFU0RldhTkgtY1kwdTc3X1F6M01qb1pfNk1CZE8xM3JkSTc3MEtHSVR5YWhISkJ6VC00VXItdE80bVg5amI1dG1YU0M5NDQtb2d3aVU?oc=5",
-   "date": "2026-12-03T08:41:34+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Observatorul Prahovean",
-   "id": "7b78aed6d909",
-   "source": "s34",
-   "category": "ro"
-  },
-  {
    "title": "În plin ger, spații neîncălzite corespunzător la Spitalul Județean Ploiești: Sesizare la Ministerul Sănătății",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVmI1cU0tZklDZWpvYWFwbUlfb3NtUGdXdGo3REkweGh0SjhVeTlCLUEyZThVeG5hZEZVTUhiRzRNODhnUDE1bnRleG00dFY3clozUjR0dnI0S0JPbEJXRWlSdnBOZWJ5cEh5VTFaRTNtZG54MjFTbTZrOHVMczQzemdFcTY0OVd4cDhTd3pudW9uSFlTR1hvQ3Z2V09HNjlXdE5rY09EUWlpQllQcl9uY194cEZNTXFRLVdGa1hnME9td2lJOGViWWRVaU8zT0h5d0Qzeg?oc=5",
    "date": "2026-12-03T08:39:17+00:00",
@@ -7571,6 +7461,17 @@
    "id": "8ded4f202f78",
    "source": "s36",
    "category": "ro"
+  },
+  {
+   "title": "Cybersecurity resilience under scrutiny",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0FISW9uZWdGMUtJeTkzdVF6ZkI1WTI4MVBkOGtaeXpfcmNWMVl3bHhnZ3pHY0NmcGhKQ3RBSlJsdnZIOHF3T0JiU2hlUHctMlFaSUFKdnZSMVN0R1Z2N200ZU13dDB4TUxubm5PY1l0MXlSU1dYTEpKNjlwQ1FRazF1Y0tvZ0Z5R2QzXzdn?oc=5",
+   "date": "2026-12-03T08:28:54+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "HR Magazine",
+   "id": "27d52bdf230d",
+   "source": "s21",
+   "category": "people"
   },
   {
    "title": "Serviciul de Urgențe fără căldură la Spitalul Județean Ploiești. Angajații s-au plâns la...",
@@ -7606,6 +7507,17 @@
    "category": "psih"
   },
   {
+   "title": "DL E&C board adopts four reform measures — NBNTV Global",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ldTlMMDREZXN0eEdXemFDaXBkMzhySG5LaEc3UFl5QjlFcWVmdmM2bFBtWTVPRjk1dzRzMlVtWG55TlF4VTlWNTVZUTZhZS0tWEVsdFVKZVJsZkVSSlcyNk1oem5oRlVwOUU0dmloUQ?oc=5",
+   "date": "2026-12-03T08:15:14+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "내외경제TV",
+   "id": "b711c9fdebde",
+   "source": "s29",
+   "category": "leadership"
+  },
+  {
    "title": "Psihologul criminalist Tudorel Butoi, avansat de Nicușor Dan la gradul de general de brigadă în rezervă, alături de Ion Țiriac",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb0RmS0VwRnYyQjVEbHRuWmdXb3pGMWxFdDRSS09BSXE2SERYbmRWcmViZHJDQWl0RGJFTl9jWEJFd1JFVGRsd2ZULWJkUVZldE83aGtESWg3OEMyX0dMdnY3QU1TYzBoUXExLWFESlVQZW84MkkwdmR3WTRxR2hwVDJiSVdfYXZRcmRHaWZkcEVHRXlOdEh5cTlKU0RzaEtYUmZVYkRR?oc=5",
    "date": "2026-12-03T08:11:51+00:00",
@@ -7639,13 +7551,13 @@
    "category": "wellbeing"
   },
   {
-   "title": "Energy & Fatigue",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OSmFONVFmV2JEdmpsUUVieTgxaGtjVnc0RUlkeUFyWFBTR3JsOEtZY2hVeUJqdk5yM2ZuZ3NTRHBCXzdROURXNXRPUFViNHhyVDVBMzlVN1RCOEpBLVpDZW9USlY2Zw?oc=5",
+   "title": "All Sexually transmitted infections (STIs) Articles | Page 1",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjJRaU9zWkcteXd6czJhQzhEVkpFMU5jQ0xXRGNQQ09GMFhhMjdTUnpFdE16SVlxZEI5bkM1LUxYRlVwLWpTWjNuM2ZfNDlURUVTQUlkTmlNQlNWdjY1RHg0QWZ2WE50NEVkRXY2R1VfUGFMaGFmeFBqZFZiMGwyU0paaw?oc=5",
    "date": "2026-12-03T08:00:00+00:00",
    "summary": "",
    "author": null,
    "publisher": "Harvard Health",
-   "id": "7349f2863e8b",
+   "id": "e93b1ea83a56",
    "source": "s12",
    "category": "wellbeing"
   },
@@ -7804,6 +7716,17 @@
    "category": "ro"
   },
   {
+   "title": "4,7 milioane de lei, leac pentru patimi",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwNHV0NlVnOEVsRlpwTkpjNlMwT2p5S3Jick14dXJCajN6NVB6QVhJZEhXSXd3bXVlcTJJZFVzOFhFT29NY0J2cF8yRGtWTldNWTdwV2JidlUwZGc1bEY3RzZ2OFlwZ1Y4bFpWa1ljQQ?oc=5",
+   "date": "2026-12-03T06:58:46+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Caon.ro",
+   "id": "1a2c7d13f626",
+   "source": "s31",
+   "category": "ro"
+  },
+  {
    "title": "Alimentele pe care le consumăm zilnic, asociate cu un risc crescut de îmbolnăvire. Ce au descoperit cercetătorii",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU1lleV9lakczblZEMlVZWTVNdDhqNF9DS0pfLVNha2JfaGtvTk5SSFo3N05SWC1BWmM0YnNGWWw5OUtnVG1SUnp1ZTM5RW82Sm1vYno1dThydTFwaGwybzloT2JCNVQwd0V5NnRtSE5oS2FFemt2aGlaajZyOTBzOWV3c2pPMlk4Uy1tcGNrVXBhZ0wzSGlueHdWOEtKc3pORzVTRWdlWTZKTUwwYUxXYnp4RUtlVU9iaWR5VUQ2aUhnRUJnRHJwQzJqZDJEV2ZPYlRVdWRkbFA1RE5RdGV1alNqWHpxY2c?oc=5",
    "date": "2026-12-03T06:50:09+00:00",
@@ -7857,6 +7780,17 @@
    "id": "c4ac189c3f68",
    "source": "s21",
    "category": "people"
+  },
+  {
+   "title": "Patru șefi, zero salariați, nicio activitate. Conducerea Eurotest încasează 25.000 de lei brut pe lună",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSXdoTkpWWGpKME04YzF3TktBUndpcjd1UkpfUDR0U1dCUndoSUwxX0tKek1STE05RmVfTlhPMFAxNXh3QWVjRDh6d2tkcTladno3cTE2LXJReEdXVzNOT09Ecl90RzlMaG9TeUUxejJOWnZhR0k0aVRRZU9ZUW1GZlNBYzJfaXpaTjZONXBXdkdPNlJDb2M0YVZCc0wyQ1FBaWdDazUwMTdxbEVFTVZWRWpraWxvU2pNYVBnaFhIcnc2eVYzN1hKQzdnQQ?oc=5",
+   "date": "2026-12-03T05:44:39+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "PRESShub",
+   "id": "0df4c445ee56",
+   "source": "s34",
+   "category": "ro"
   },
   {
    "title": "KOTRA wins top HR award as young staff teach executives AI, new trends",
@@ -7934,6 +7868,17 @@
    "id": "67f0fbaba1b3",
    "source": "s22",
    "category": "people"
+  },
+  {
+   "title": "Mai multe oportunități, o revenire fermă pe piața muncii.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUpUOW9xZ2FGZkV6N2dnWTFqT0dCcERnVWkzUC1DaDBrd3pua0ZnN3NYSEZ5Q1lSS21NMzJ4UlIyR0Nrb2dkcE5uRm0zRlJvLXFud3p2dWRTN3BVaEgtNXVBZnJzWTg3dmVGMGZNLWgzWXlzM3BrVHhuaWNUVThreg?oc=5",
+   "date": "2026-12-03T05:00:04+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Vietnam.vn",
+   "id": "37e386a85055",
+   "source": "s34",
+   "category": "ro"
   },
   {
    "title": "Understanding the new prostate cancer screening guidelines",
@@ -8024,17 +7969,6 @@
    "category": "ro"
   },
   {
-   "title": "Când i-am întrebat pe studenții din Iași dacă ar lucra într-o editură, mi-am dat seama că poate întrebarea era alta",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0p0RndQVWlnWjl4Vm9sS0htWjZHX3JJaE1odXMwejBVWnRWdS1jUkVsNW9Pd091RzhjeGpfOE1sY213UDRFOVplMHVRNUNBR2trQ1FjNjZXNUtKRUlISjZIeS1ZZVFLc2lrT3lnTy13Y1ZPVEp6NGhybGFLSE1kWENRb3BBTFYwdjNIRWFEOHlsa0pBS2tIRlNXdWFDZWpoZldSRk95c2ZvenBKa09HV2Jn?oc=5",
-   "date": "2026-12-03T04:07:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Republica",
-   "id": "571d3f3dfddf",
-   "source": "s37",
-   "category": "ro"
-  },
-  {
    "title": "Ministerul Sănătății a raportat că variola maimuței a intrat în Vietnam.",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2Q0NGdkWkcyd2p5d1c2Y2NONk4zRVRRdTlYdk5EVVh2ZFgzU1VsQUkxY01mTkF2ck1BQzd4eVpuWFJNVy0wUVJJUHdhVFgxQWVqSW5QU0ZMaVR4NnRhUjBrUzVPTjUxNlRyMGM2QlVERUxHTm8tam45bDZObWRYRWI1cnZfMEw0VTBJUA?oc=5",
    "date": "2026-12-03T03:07:24+00:00",
@@ -8079,6 +8013,17 @@
    "category": "wellbeing"
   },
   {
+   "title": "Ministerul Sănătății a solicitat mai multor localități să elaboreze planuri pentru asigurarea siguranței alimentare pentru anul APEC 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0lDNURtTmN4QWRUQktES2x0OU9QbFBmUDVsaXhXb0hxTFdVWF83Qjd0dGhQejBXV2QwMFQzOFJlNlpseENTSEFRZHJxdlFiMk1DQ21sYVd6ZEZhU29KaTJJUnk0aDg1Ty1QSURKb2JxMkViN1RXODVXLThlUFp0VEhaRTRhRW9vYVdWYmh5MzVsR1NWcjlfVFVYZnNPVzZfNmZJOUdSb0FBY1hrMENhSkpZUk5JRXBuQS1IZ3BBNFNfaWM?oc=5",
+   "date": "2026-12-03T02:09:14+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Vietnam.vn",
+   "id": "4d7c2a87dcee",
+   "source": "s36",
+   "category": "ro"
+  },
+  {
    "title": "DL E&C Board Blocks Chairman Lee Hae-wook From Issuing Direct Work Instructions... No Apology From Chairman",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HR1VCNThNdWE1MWVMSFFyM3lJdm96UFpPTThnVmNmMTFGUDB4eVJvVW1xSjdfUjNBWlFfaDVySnRXbS0zM0N4aElqLWZqQnYyMnc?oc=5",
    "date": "2026-12-03T01:35:47+00:00",
@@ -8099,17 +8044,6 @@
    "id": "8c2a055ba238",
    "source": "s29",
    "category": "leadership"
-  },
-  {
-   "title": "Workplace mental health concerns spill into homes and communities",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFlKX2VLSW9PbHBsQXh3VmRPVkZHdEN1Zmx0OHNKbmtXc29oTkl5VDE4WFN5bG53dmNGcWtjU0VkazRkX1ZaY3NVbUdkR1VmU3RVN0R1YW0xZlhyWlRjRmc2Ny1qQlR1MVNyYWV4bGxLUVVEbzJXc2p1S2ZwRk5vNTRURnJIMXczWnpheWRudjMyams5OG41VjluaFVJczA?oc=5",
-   "date": "2026-12-03T00:52:11+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "FBC News",
-   "id": "4d1a1430c19b",
-   "source": "s13",
-   "category": "wellbeing"
   },
   {
    "title": "DL E&C moves to curb chairman's direct orders after gapjil controversy",
@@ -8211,17 +8145,6 @@
    "category": "psih"
   },
   {
-   "title": "Supplemental Material for Morphology in Reading Comprehension Among School-Aged Readers of English: A Synthesis and Meta-Analytic Structural Equation Modeling Study",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0VfTVNBRnRKY0V1OVU1elhfc2c2ZjBmeXdVemxUaDFVMlhxWkttVl9NOVVXSkFBWFo0RUxfbU40dW1xV0REWFBxdWdHSWM3Rm4tMEJMMXNQM1NtbVJ1eHJGZDJxcmwtaWhUYTZBOVRZOVlTOEpHc3dvVzBiU0lleGdXLTQ?oc=5",
-   "date": "2026-12-03T00:11:22+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "American Psychological Association (APA)",
-   "id": "c1d3428c053c",
-   "source": "s6",
-   "category": "psih"
-  },
-  {
    "title": "„Nu e locul tău aici” este în primul rând un film despre ratare",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12NU10dVlyZXpxYlNxVkxpSDJkREtFU2p0OHlzakI1dFAzZWM1LW5tNmxDRkV6Wk82N0FDOVZUcjE0OUYzdzVZT09QekhINjliZVYtNg?oc=5",
    "date": "2026-12-03T00:03:00+00:00",
@@ -8317,6 +8240,17 @@
    "author": null,
    "publisher": "Harvard Health",
    "id": "706c0cfbbf09",
+   "source": "s12",
+   "category": "wellbeing"
+  },
+  {
+   "title": "All Social engagement and relationships Articles | Page 313",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHk5NTFpOFZqQTFnTXJvejg3dFA4MTg4aU9hazlZOVBIYmVOdjU2Y3MtQnh2T05xSWpHcy1RRnBaTlJXM2Vld3lvWjM2eEU2RTRqcHNQb1FKVFl6LWI3VjNlV0tUeXFCVkk3NDY4X3g4WENQUVZPOXZHMmJrNk12QVFJZTB2VXFya2NNT2d3?oc=5",
+   "date": "2026-12-02T23:07:45+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Harvard Health",
+   "id": "a31c9e5b293e",
    "source": "s12",
    "category": "wellbeing"
   },
@@ -8517,17 +8451,6 @@
    "id": "6f4e40d8e219",
    "source": "s12",
    "category": "wellbeing"
-  },
-  {
-   "title": "What Warren Buffett Taught Us About Management",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rb3FueGs2b09QTEFRUTl5UG5OZWJQSWhrU2loSjIxNThoUTRRa0VRWm45OHduTTdNVEJ0RnpZM2NPeVVWcEx1Rl9pem9zU1dDME9meXgwUFNkM2ZNX2FQeW9YbVhnVGpyNkJjUTFjUjVaTm5qWndGTElR?oc=5",
-   "date": "2026-12-02T19:43:07+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Harvard Business Review",
-   "id": "d37db8baed10",
-   "source": "s26",
-   "category": "leadership"
   },
   {
    "title": "Unsung brain cells may help explain why some people are more resilient to stress",
@@ -8772,6 +8695,17 @@
    "category": "people"
   },
   {
+   "title": "Psychology Matters: Dying is all of our business",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94UjU5YjQzRjk0c0VtN1Q3Z24teEFtWG1SNXNVbjR1eFZXOUl5X1RKRnZFd2FqQTVOMkFwNzJaczh6MTFzWlA3UWwzMl9CT1QwVlJoQThRYW9SZ25rQTlSOTRtQ3NzV2stdUhoRnBCVXFxTXZaN21TRg?oc=5",
+   "date": "2026-12-02T15:37:53+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "British Psychological Society",
+   "id": "fe330c49872f",
+   "source": "s7",
+   "category": "psih"
+  },
+  {
    "title": "BPS supports calls for greater funding for ME/CFS research",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSzItbHoyTjBSTm1GQVQ1eHlCanRTdlFTRHpUZVlXWFM1UFFrMGZNR3FTbFhrM256VDRGU3gwQllrU0tXcHFzdzdHMzY3MXZLSHNkdXVORG1UWFlyUkl4cnE3UkQ3aVZVQjNzbVRsanlFTnlUSkVoSm1tcWVkeHlycWdzaw?oc=5",
    "date": "2026-12-02T15:37:26+00:00",
@@ -8783,17 +8717,6 @@
    "category": "psih"
   },
   {
-   "title": "Psychology Matters: Dying is all of our business",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94UjU5YjQzRjk0c0VtN1Q3Z24teEFtWG1SNXNVbjR1eFZXOUl5X1RKRnZFd2FqQTVOMkFwNzJaczh6MTFzWlA3UWwzMl9CT1QwVlJoQThRYW9SZ25rQTlSOTRtQ3NzV2stdUhoRnBCVXFxTXZaN21TRg?oc=5",
-   "date": "2026-12-02T15:37:26+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "British Psychological Society",
-   "id": "fe330c49872f",
-   "source": "s7",
-   "category": "psih"
-  },
-  {
    "title": "Cel mai chipeș „Prinț fermecător” din Asia: Depășirea depresiei, o căsnicie privată.",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWE2RDgwWHE2WTJRZHhOZF9SSy1WVlJxb3NDbllBZmFOcjdlcVlSQ2ZoZThKZGhmMGYtZDVBMVFfSklJcmUtamVRbmNiay02NjRzeWFVLW1mekxKMUIzNmp4WFlvcU1BUm5hTzhGNEdWQlF6b1dVWlhlOVBaN010cVR2R3c1bFZQX20wR0Q1X1ltTzFxWlBWVlpTY3l4aUpG?oc=5",
    "date": "2026-12-02T15:20:46+00:00",
@@ -8801,6 +8724,17 @@
    "author": null,
    "publisher": "Vietnam.vn",
    "id": "e730daa957e7",
+   "source": "s31",
+   "category": "ro"
+  },
+  {
+   "title": "„Parcă sunt tras într-un tunel”",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVl0Zkt3V1V2WGRKbkZKODYyc3FPVmpvM2N5aktEX3FGakFUcjM4NXNxcFlYQmR2SWIyaWpIUVhuVU9pT2tqck5iM20xN29NU0FiUUJ6WERmTjFQZlJLaTdKZ2VrZ1BtdnZtVmtIZHNGaVdJT1lvVWhveFF2eDNaa3ZfUlBQX1pZQzZ2WkEweEFSR3Q5WW9oQU9Zck1ZWms?oc=5",
+   "date": "2026-12-02T15:16:44+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "GOLAZO.ro",
+   "id": "3f09efabb4ba",
    "source": "s31",
    "category": "ro"
   },
@@ -8933,17 +8867,6 @@
    "author": null,
    "publisher": "Personnel Today",
    "id": "6201b695d467",
-   "source": "s17",
-   "category": "people"
-  },
-  {
-   "title": "Britain’s biggest banks to offer 6,500 work experience opportunities",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1ZJS0lzdmpFVnUwa1hpNDdmVWdDQi02dXE2eXJrZDU4Zmtjdl9sazVqM19tYzRMVU50NHRHazRHNGdrYndtMlRjNFpyaDFXZUQ0aWdFem9WSXNfMy1HNmRnanJ0R1BoSndvem5iNmlNY3J2TEVwT254YUYzdDM2ZVlYcUNCOUIyV3FJbms0V18xb3hXSUIyNXlYNlR2LTAtcmNJ?oc=5",
-   "date": "2026-12-02T13:23:13+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Personnel Today",
-   "id": "0ec205340e44",
    "source": "s17",
    "category": "people"
   },
@@ -9091,17 +9014,6 @@
    "category": "psih"
   },
   {
-   "title": "Meg Ryan, dată în judecată de fostul ei asistent personal. Acuzații grave la adresa actriței: \"Un comportament extrem și revoltător\"",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONi1NWGUyR0djT1NfVG1mUE9qaWo4M0pGRVp6WWJsRURQSlBuaXBHM1pPbXBFUDRpcXpkeVhDUE5VNU52LWR3XzFHYmRpNTVhanNvM3gwWmI1YXUtTk5GSVQwN1l4aDRJRGFsanVCeUR2YzZRLURfeEJ2Tk9nb3Z3d2FDdDZYY21ZZnJYYklhODdvMW14WGNHSGdCdlY2VDNZb1p4S05YU1dVSlB3UkxtcS1ZVldFOExfX0dwVDJrYWZ6OU92bjlWX2lJQ1doSzJtb0lQY3FnbnlwQWduaVZzaXdQR19OaHJ6VjNWZncyQU1QN0ZzeEE?oc=5",
-   "date": "2026-12-02T11:51:13+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Film Now",
-   "id": "7645bdf04939",
-   "source": "s31",
-   "category": "ro"
-  },
-  {
    "title": "Joint association of concurrent changes in presenteeism and work engagement with change in firm-level operating income per employee: a two-wave ecological panel analysis of Japanese companies.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43122972/",
    "date": "2026-12-02T11:33:00+00:00",
@@ -9166,17 +9078,6 @@
    "id": "1917ea386565",
    "source": "s43",
    "category": "research"
-  },
-  {
-   "title": "Pot începe lucrările la Centrul de Sănătate Mintală și Prevenirea Adicțiilor de la Caransebeș",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjBSTEJzM09RSnZvNEpHZ193WFYwS1NuQ1h0cnNNRTR2cXE5M3hfLW1WcWpxY1JTU1hzTHpULXMzcjR1XzlsdW1UT3AwOFVRcE1VMFhFQldvSFFpZkFvWlZjRk1VNm9NaGEzYXpEem1WWFUxT3Q0M2x0MUVkeHlpM25yYjNhdDhtYVdVdEdvVWNYZldPc3dTOFY5MFNDNUY4bFd6ZG4ycjhoSzNucm9oZTBlN09HY3MtZHc?oc=5",
-   "date": "2026-12-02T11:09:49+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Caon.ro",
-   "id": "4ace72884c54",
-   "source": "s31",
-   "category": "ro"
   },
   {
    "title": "Workers doubt leaders will act on concerns about influential colleagues",
@@ -9267,6 +9168,17 @@
    "category": "people"
   },
   {
+   "title": "Top 10 HR questions November 2026: rejecting transferring employees",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2RjamdJZHdjMXM1OTNjVC1NaXJLMmpFQTEwczJjOUpWN0cwSndzajJPYkpRUDgzY3ItMW1xTWl5QVMtelRkVmt0LVJaRG1icEVrUHR0UlB6ZkgxckdtVzh2c0FQaHFIdWU2WnNDaVJ4RzBOOGIzWU1JMTZtU3BKbEhHaEhSTzdlVkU1UGh1MXpJZUlzczJuZkZYU3BDeGFYaDNr?oc=5",
+   "date": "2026-12-02T09:10:45+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Personnel Today",
+   "id": "c3537c4bd768",
+   "source": "s17",
+   "category": "people"
+  },
+  {
    "title": "Românii din diaspora și dorul care nu se vede. Cum afectează plecarea din țară echilibrul emoțional",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcXJvcDVXb1N4dUhjUElud0lzSFNxVWp6NkhIOGRDeXVHaUs3a2l6UkdvS09sYVMzVERYZzF3NDhsODk3bTZtMm1hR0xhSndQZDZnN3FGTGJ1bmFxR3dlX1hWRGUtcTE4RDJRR2N0WXZKekY4Q0RXLUU1MlV5RnJvMFc0djZpRTU4R2JnRy1UY3BMS0hHU2h2R3U4b1N3VnlqNS1qMGhneXlRdHVqUkFDSExpbWlRQ01FQzRVZDVfUQ?oc=5",
    "date": "2026-12-02T09:06:24+00:00",
@@ -9342,28 +9254,6 @@
    "id": "698da915f4d0",
    "source": "s23",
    "category": "people"
-  },
-  {
-   "title": "What is organizational culture? And why should we care?",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTzgycFVIVUF0YmNKaks3YTI2eFA0eThTRmJUcjB1Y1dOSHdHWGJRLVJ0QlNSWjZwRGlNTF9tc3UtRU9HOVd4UXhxSE9GWnRRY25YQVBKR1hFX0JBazlVcHBFbXVJY1IyN2tfc1lJOVRsUUJfbG00NU1tYXNWU1hoSk5VSkw5cVpGMzBXNEZ3WUlLRC1CNXR0Z0tuM0ZjYkI3MzFyMW5GbWxrZUxRR0xFYXlzWQ?oc=5",
-   "date": "2026-12-02T08:00:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "www.imd.org",
-   "id": "28381b522238",
-   "source": "s29",
-   "category": "leadership"
-  },
-  {
-   "title": "Think Mental Health launches Digital Academy - Smith+Nephew takes two programme",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYVhnZlc5WC1fY2gycy1MajJTOEtYYmJ3c3RUMXZtT21XLWk4TllBd3BSOFpEVkFWcVBWcVdMLWxsMC1CYXhyUEExdzlEYmpOUVdOT2J0ZmVTb0tVem5qNmR3eVJjaDF4VkZaaHlXNnp2c2FxTU9ZU2g5U2FjcngtM1VyMUFOYXkwREV2dEZFS2VLX0xpNHpHcXo1dTlOeVZXcUpObzJCZ1ZfQkZfRVhnZ0FIV2o0dUxiUE0wNw?oc=5",
-   "date": "2026-12-02T06:08:58+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "Insider Media Ltd",
-   "id": "844f532a63bb",
-   "source": "s13",
-   "category": "wellbeing"
   },
   {
    "title": "People First, Technology Enabled: The Future of Municipal Work",
@@ -9531,15 +9421,15 @@
    "category": "research"
   },
   {
-   "title": "Daily Digest: Nvidia's Jensen Huang says he 'doesn’t think' he passed sensitive information, 'Riverboat Ron' takes reins at Cal - San Francisco Business Times",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVJNeGRFRnBrd2ZsVkFCMnViQW5QRjUxd010RDlkdDlMM1ZFbEliY2pFdmc4dmEyWGJ5bnc4LTlFY2ZZU252ZVVjejFuZlZ0Y1htNVU0SU10X3ZBc1lEZ19qY1gyRmw5b3hlWXRlenpSV2FXYTlLc3NUZkV4cEJRLTh3QnBHRkxUU24yQURjSVNlemlPWEdKVFB1V1RBMEx1SDVjNDNTdjFVT0pmRFJN?oc=5",
-   "date": "2026-12-01T21:50:00+00:00",
+   "title": "Tkachuk Brothers react to Dylan Larkin trade",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuUGMwSWpBUkZWY2ZOcnlIRGgyQ2RKTEFxZWpDSmVNdk5iaUE2MkdCWUhOZVhXblJ6VTdkVWlXUDFJdVUzRE1fNUJaRkt2QnAtaElRbThrOE1vNi1ubG9RMkt4SjNwWlNlamNJVEhxeTZqNGVHMzVR?oc=5",
+   "date": "2026-12-01T21:39:02+00:00",
    "summary": "",
    "author": null,
-   "publisher": "The Business Journals",
-   "id": "77f09b594903",
-   "source": "s13",
-   "category": "wellbeing"
+   "publisher": "The Rat Trick",
+   "id": "620b29181524",
+   "source": "s29",
+   "category": "leadership"
   },
   {
    "title": "Social partners",
@@ -9960,17 +9850,6 @@
    "category": "people"
   },
   {
-   "title": "Pune Entrepreneur Launches AI Health Platform That Predicts Illness Before It Strikes, Mobile App Now Live",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaXBId2RrOURKX2dPMWFTR1ZWSzZGUnhEVUkwTDQ5YXFwbGtDblVzV1ZDbm5Ub2ZwTnZVX0FzZ1d5TXBmXzdPVzhHOGVhc29lYjhHY0trQTlWNGtQNk52SXptZnZHZXJyenlvc2h1eHJMRFMwcmtWVXhUTzRjN0NyM0FOVVplNmdLb2JfaEtObHctUVJVLTA1V2M4NERhWUtxTXZsV3ZfZ1VSNV9PVEVFcFFTZldnRlBreC1JRnE1U3h5bHN2R21OQXB3?oc=5",
-   "date": "2026-12-01T07:16:35+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "PUNE PULSE",
-   "id": "f4425a23e47f",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
    "title": "Deciziile grele: cum alegem când nu există răspuns perfect",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUVN3OEd0R01sQ1VmeDQyY3QwUGQ5ZnhackNZS04wdXNRRTZaSHFzdmxHcGd5VzNZMkszSkhuN2piRVNBc21GdndrUVJaWEJtZmVMM3poTXoyS1dDM05vNzUxdWZHTEFwSHFmRml2RFBydGNtcTEtZGtXVXBhSEdKdmJoaWdJaHFsdUppNEt0ajBfam11bUtjc1MxNElfVzhTLVVQd1BRbkw3aUtFeUM0VXJsSnVLU09QMHZlM0o1OFE2YWpGR2w4?oc=5",
    "date": "2026-12-01T07:00:58+00:00",
@@ -10279,6 +10158,17 @@
    "category": "people"
   },
   {
+   "title": "What is it most beneficial to feel grateful for?",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWJqUlpUY1JnaHEteEVMVjVpUExVQUVlZDBrT2RCbHBXLVYyV3VxRndtQW56RXNZcHRBZXlSRmFFQWt2TVo2Rm9KRENSTUlLTkhxQVVybEl5Q1QxS1lwYUNBRHgyR2JDS1FBMnZwMDVDRUF3b3RfNkk0dHZNME1KUGl3?oc=5",
+   "date": "2026-11-30T17:40:16+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "British Psychological Society",
+   "id": "9b2f12648069",
+   "source": "s7",
+   "category": "psih"
+  },
+  {
    "title": "One in Three Young Adults Turn to AI Chatbots for Mental Health Support",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FUExQZFVlcmN0SWNqSUlNX1JKZHFORXFSSlp3QUd4ZkQ4VHFBOXhUOE43WFdNN2tocHhWdFZqeDAyMVNIdTM3eFIyc1BVbTVrZEtacEdXb0dUcXJXSHp2R1FlalNJNnVpNDhMMmFVejl5NzZfdWxBYjhn?oc=5",
    "date": "2026-11-30T17:39:09+00:00",
@@ -10375,6 +10265,17 @@
    "publisher": "HR Executive",
    "id": "92bc7d389ba9",
    "source": "s18",
+   "category": "people"
+  },
+  {
+   "title": "Tanmoy Das Joins BFIL As Vice President And Head HR",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYm9LNF9CTmdHZjdETWIzcHlEc1pfOXlLWXFmOWc5RjhCVDNaS2NiMzBYNmNVRExGSzBia2NLdjFOWktwTjNLTDZlZmlGNE13UG5SbHQyd3NvRkdzcU1WRG5rVjJweFJ6QkVUQjRjM25nQkFnZi1NUGZSSk9pUGgyM1NsUjM2WUk0N1VDVm9QeGp2Zkw5LXB2NlFOVlFpcDBwall0TXFSRWhmQ2FL?oc=5",
+   "date": "2026-11-30T12:40:26+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "TradingView",
+   "id": "0755d8932a23",
+   "source": "s20",
    "category": "people"
   },
   {
@@ -10521,17 +10422,6 @@
    "category": "psih"
   },
   {
-   "title": "Fernando feature image",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm9RaTJtclBSYV9sUW1yTjdGejJsQ2V1T25pbjcxLUYtT1ZOc0xwSTNwNWNaUWtwVGZ0X2REa2sxQTF4UE9qMGlTYTdlQVRfbUJqeUxlQjBGdGoyWk04SkhRVFFqd0U0QTB6d1haRkY1MmxZLWpUMnhoQXFUeXpKQXNHUHl0Rzh3U2lwNkJEbFFpRTJqamtPajAxM21ta0pLTG5zemk1ajhRMTJySkh5cmRDcS0zQQ?oc=5",
-   "date": "2026-11-30T08:00:00+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "National Press Foundation",
-   "id": "ddaac68c9ee3",
-   "source": "s13",
-   "category": "wellbeing"
-  },
-  {
    "title": "Article",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WTVBwMkVDLTIwNTFUX0h5UGZoOU1SaHNuX09fVlYzSm9QUDZDVGhwMWN6UkFDWmM0Ni1OYlRIMHhSZUVaZ0ctZmRaN2tFWlowcXpn?oc=5",
    "date": "2026-11-30T08:00:00+00:00",
@@ -10573,6 +10463,17 @@
    "publisher": "CIPD",
    "id": "acb58f2fe1d8",
    "source": "s23",
+   "category": "people"
+  },
+  {
+   "title": "Homepage | Eurofound",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54dWhwR1lHZ0JaYjRxVGhzR3otd1c5cE1wSXc3YlhxRlhfNkwtZnVQbjJRaEZIUkhWcUFTSVBaZ09rS01Wc3AwTS02NVVnNTl3?oc=5",
+   "date": "2026-11-30T08:00:00+00:00",
+   "summary": "",
+   "author": null,
+   "publisher": "Eurofound",
+   "id": "c4745a750091",
+   "source": "s25",
    "category": "people"
   },
   {
@@ -10684,17 +10585,6 @@
    "id": "72be99b68bab",
    "source": "s17",
    "category": "people"
-  },
-  {
-   "title": "Communities 2032 Hackathon: Connecting beyond your specialism",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlloUlhLWktmN1hLZGRQNHEya0pOY05BMlNyMUEtYkYxYVpkOGwtdUxxbE5kaTVYQnRvVnFVVUtEcjRHdjZxLUtlcjVfbTdEUkZPQXVIbHlHZEtabVZSaGxGR1pQaWc2OW01d3BLbjlVcjl0N0VyTnU2NzFFZnpKVDhQdl80TjhmOGpvN0NicWdIRWM?oc=5",
-   "date": "2026-11-29T17:12:47+00:00",
-   "summary": "",
-   "author": null,
-   "publisher": "British Psychological Society",
-   "id": "50f3739c89fb",
-   "source": "s7",
-   "category": "psih"
   },
   {
    "title": "The significance of subjective loneliness in Japanese university students with internet gaming disorder tendencies: A cross-sectional study.",
